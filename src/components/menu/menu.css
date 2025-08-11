@@ -1,0 +1,15 @@
+
+.menu_bg{
+    background-color: #1C1E53;
+}
+.menu_bg .ami a{
+    color: #fff !important;
+    font-family: "Poppins", sans-serif;
+    padding: 0 20px !important;
+}
+.menu_bg .con a{
+    border: 2px solid #fff;
+    padding: 10px 20px !important;
+    border-radius: 30px;
+    color: #fff !important;
+}
