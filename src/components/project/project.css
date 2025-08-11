@@ -1,0 +1,34 @@
+.big_one{
+    position: relative;
+
+}
+.big_one::after{
+    position: absolute;
+    content: '';
+    height: 100%;
+    width: 40%;
+    background-color: rgba(28, 30, 83, 0.66);
+    left: 0;
+    top: 0;
+    transition: 0.5s;
+
+   
+}
+.big_one:hover::after{
+    width: 100%;
+}
+.big_iiner{
+    position: absolute;
+    width: 40%;
+    left: 0;
+    bottom: 40px;
+    z-index: 2;
+    opacity: 0;
+}
+.big_iiner h2{
+    font-size: 24px;
+    color: #fff;
+}
+.big_one:hover .big_iiner{
+    opacity: 1;
+}
